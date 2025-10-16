@@ -1,0 +1,321 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.sheet{
+    display: flex;
+    margin:8%;
+    background-color:white;
+    justify-self: center;
+    gap: 25px;
+}
+.one{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.create{
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(31, 66%, 93%);
+    height: 40vh;
+    width: 15vw;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    border-radius: 8px;
+}
+.create img{
+    display: flex;
+    width: 10vw;
+}
+.write{
+    display: flex;
+    flex-direction: column;
+    background-color:hsl(39, 100%, 71%);
+    height: 43vh;
+    width: 15vw;
+    border-radius: 8px;
+}
+.write h1{
+    margin: 8%;
+}
+.write img{
+    display: flex;
+    width: 15vw;
+    height: 25vh;
+    padding: 8%;
+}
+.social{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-color: hsl(256, 67%, 59%);
+    border-radius: 8px;
+    height: 30vh;
+}
+.social span{
+    color: hsl(39, 100%, 71%);
+}
+.social img{
+    display: flex;
+    width: 10vw;
+}
+.flexside img{
+    display: flex;
+    width: 15vw;
+}
+.maintain img{
+    display: flex;
+    width: 12vw;
+    margin: 8% 5% 0% 10%;
+}
+.maintain{
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(39, 100%, 71%);
+    height: 25vh;
+    width: 15vw;
+    border-radius: 8px;
+    gap: 5px;
+}
+.maintain h2{
+    display: flex;
+    width: 8vw;
+    margin: 4% 8% 4% 8%;
+}
+.schedule img{
+    display: flex;
+    width: 15vw;
+    height: 35vh;
+    margin: 5% 0% 5% 0%;
+}
+.schedule{
+    background-color: hsl(254, 88%, 90%);
+    border-radius: 8px;    
+}
+.schedule2{
+    display: flex;
+    flex-direction: column;
+    margin: 10% 0% 10% 8%;
+}
+.fig img{
+    display: flex;
+    width: 10vw;
+    margin: 0% 0% 0% 8%;
+}
+.fig h1{
+    margin: 8% 0% 0% 8%;
+    font-size: xx-large;
+}
+.fig h4{
+    margin: 0% 0% 0% 8%;
+}
+.fig{
+    display: flex;
+    flex-direction: column;
+    gap: 13%;
+    background-color: white;
+    border-radius: 8px;
+    height: 24vh;
+    width: 14vw;
+}
+.growflex img{
+    display: flex;
+    width: 13vw;
+    height: 19vh;
+    margin: 5% 0% 5% 5%;
+
+}
+.growflex{
+    display: flex;
+    background-color:hsl(256, 67%, 59%);
+    height: 24vh;
+    width: 34vw;
+    border-radius: 8px;
+    gap: 5%;
+}
+.growflex h1{
+    display: flex;
+    color: white;
+    width: 45vw;
+    margin: 10% 0% 10% 0%;
+    font-size: xx-large;
+
+}
+.flextop{
+    display: flex;
+    gap: 25px;
+}
+.flexcolum{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.flexside{
+    display: flex;
+    gap: 25px;
+}
+.manage{
+   display: flex;
+   flex-direction: column;
+   background-color: white;
+   border-radius: 8px;
+   height: 25vh;
+   width: 14vw;
+}
+.manage img{
+    display: flex;
+    margin: 10%;
+}
+.manage h2{
+    margin: 0% 0% 5% 8%;
+    width: 15vw;
+}
+.two{
+    display: flex;
+    gap: 25px;
+    flex-direction: column;
+}
+.flexbottom{
+    display: flex;
+    gap: 25px;
+}
+
+
+
+
+
+@media screen and (max-width:950px){
+.flexside{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+.flextop{
+    display: flex;
+    flex-direction: column;
+}
+.flexbottom{
+    display: flex;
+    flex-direction: column-reverse;
+}
+.sheet{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+}
+.social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.social img{
+    display: flex;
+    width: 40vw;
+    justify-self: center;
+}
+.social h1{
+    display: flex;
+    flex-direction: column;
+    width: px;
+}   
+.one{
+    display: flex;
+    flex-direction: column;
+    margin: 8%;
+    justify-content: center;
+}
+.manage img{
+    display: flex;
+    width: 85vw;
+}
+.manage h2{
+    display: flex;
+    width: 80vw;
+}
+.maintain{
+    display: flex;
+    width: 90vw;
+    margin: 0%;
+    height: 30vh;
+}
+.maintain h2{
+    display: flex;
+    margin: 4% 8% 0% 3%;
+    width: 80vw;
+}
+.maintain img{
+    display: flex;
+    width: 45vw;
+    margin: 4% 8% 0% 3%;
+}
+.schedule2 h2{
+    display: flex;
+    justify-content: center;
+}
+.schedule2 img{
+    display: flex;
+    width: 70vw;
+    margin: 5%;
+}
+.schedule2 h4{
+    display: flex;
+    padding: 5%;
+    justify-content: center;
+    text-align: center;
+}
+.schedule{
+    display: flex;
+    justify-self: center;
+}
+.growflex{
+    display: flex;
+    flex-direction: column;
+    width: 90vw;
+    height: 48vh;
+    align-items: center;
+    gap: 0%;
+}
+.growflex h1{
+    display: flex;
+    width: 60vw;
+    text-align: center;
+    margin: 0%;
+}
+.growflex img{
+    display: flex;
+    height: 25vh;
+    width: 60vw;
+}
+.flexbottom .fig{
+    display: flex;
+    width: 60vw;
+    gap: 8px;
+}
+.fig img{
+    display: flex;
+    width: 35vw;
+}
+.create{
+    display: flex;
+    width: 75vw;
+}
+.write{
+    display: flex;
+    width: 75vw;
+}
+.write img{
+    display: flex;
+    width: 45vw;
+    height: 75vh;
+}
+.write .h1{
+    display: flex;
+    width: 70vw;
+}
+}
